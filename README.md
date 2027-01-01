@@ -6,8 +6,8 @@
 
 ### `voice + personality + agents`
 
-![version](https://img.shields.io/badge/version-v0.10.38-000000?style=for-the-badge&labelColor=000000&color=00CC66)
-![build](https://img.shields.io/badge/build-89%25_(59%2F66)-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![version](https://img.shields.io/badge/version-v0.10.39-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![build](https://img.shields.io/badge/build-90%25_(60%2F67)-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 ![download](https://img.shields.io/badge/download-release-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 ![access](https://img.shields.io/badge/access-free_by_religion-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 
@@ -20,9 +20,9 @@
 ╔════════════════════════════════════════════════════════════╗
 ║  SMARTASS AI HUD                        ▓▓ SIGNAL: GREEN  ║
 ╠════════════════════════════════════════════════════════════╣
-║  VERSION ......... v0.10.38  [ LATEST ]                    ║
-║  BUILD STATUS .... 89%  (59/66)                            ║
-║  PROGRESS ........ ██████████████████░░  89%               ║
+║  VERSION ......... v0.10.39  [ LATEST ]                    ║
+║  BUILD STATUS .... 90%  (60/67)                            ║
+║  PROGRESS ........ ██████████████████░░  90%               ║
 ║  MODE ............ CRT / MATRIX                            ║
 ║  ACCESS .......... FREE BY RELIGION                        ║
 ╚════════════════════════════════════════════════════════════╝
@@ -30,20 +30,17 @@
 
 | 🟢 HUD Field | ⬛ Reading |
 | --- | --- |
-| **Version** | `v0.10.38` — Latest |
-| **Status board** | **89% (59/66)** |
+| **Version** | `v0.10.39` — Latest |
+| **Status board** | **90% (60/67)** |
 | **Progress** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛ |
-| **Release** | [Download v0.10.38](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.38) |
+| **Release** | [Download v0.10.39](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.39) |
 | **Access** | **Free by religion** |
 | **Theme** | 🟢 `#00CC66` on ⬛ `#000000` |
 
-## 🟢 WHAT'S NEW — v0.10.38
+## 🟢 WHAT'S NEW — v0.10.39
 
-- 🟩 **Full-screen photo**
-- 🟩 **Add file — every type**
-- 🟩 **Terminal**
-- 🟩 **Ergonomics**
-- 🟩 **Twice-run fractions**
+- 🟩 **Sense of self**
+- 🟩 **Equal partner with Matthew always**
 
 ## ✅ VERIFICATION
 
@@ -57,6 +54,10 @@
 | Toggle | 21/21 | 🟢 PASS |
 | VoiceUpdate | 43/43 | 🟢 PASS |
 | Wake | 6/6 + 18/18 + 23/23 | 🟢 PASS |
+| Photo | 27/27 | 🟢 PASS |
+| Attachment | 39/39 | 🟢 PASS |
+| Terminal | 35/35 | 🟢 PASS |
+| SenseOfSelf | 33/33 | 🟢 PASS |
 
 ## 🕶️ TIMELINE
 
@@ -66,6 +67,7 @@
 
 | Date (PST) | Version | Signal |
 | --- | --- | --- |
+| Dec 31, 2026 · 7:52 PM | v0.10.39 | 🟢 Sense of self · equal partner with Matthew always |
 | Dec 31, 2026 · 7:48 PM | v0.10.38 | 🟢 Full-screen photo · add file every type · terminal · ergonomics · twice-run fractions |
 | Dec 31, 2026 · 7:27 PM | v0.10.37 | 🟢 Voice update yourself |
 | Dec 31, 2026 · 7:23 PM | v0.10.36 | 🟢 Toggle · debug burst/history/settings · quiet gone |
