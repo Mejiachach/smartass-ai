@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Smartass AI - dark Morph Green and black banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Smartass AI banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#000000"/>
@@ -20,15 +20,12 @@
     <path d="M60 60 H180 V105" fill="none"/><circle cx="60" cy="60" r="5"/>
     <path d="M1220 300 H1100 V255" fill="none"/><circle cx="1220" cy="300" r="5"/>
   </g>
-  <text x="640" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" letter-spacing="8" fill="#00cc66">MORPH GREEN / BLACK</text>
   <text x="640" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900" letter-spacing="4" fill="url(#green)">SMARTASS AI</text>
   <text x="640" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#b6ffd1">voice + personality + agents</text>
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="700">
-    <rect x="350" y="262" width="170" height="42" rx="21" fill="#000000" stroke="#00ff88" stroke-width="2"/>
-    <text x="435" y="290" text-anchor="middle" fill="#00ff88">DARK MODE</text>
-    <rect x="540" y="262" width="200" height="42" rx="21" fill="#00cc66"/>
-    <text x="640" y="290" text-anchor="middle" fill="#000000">AGENTS</text>
-    <rect x="760" y="262" width="170" height="42" rx="21" fill="#000000" stroke="#00ff88" stroke-width="2"/>
-    <text x="845" y="290" text-anchor="middle" fill="#00ff88">VOICE</text>
+    <rect x="445" y="262" width="200" height="42" rx="21" fill="#00cc66"/>
+    <text x="545" y="290" text-anchor="middle" fill="#000000">AGENTS</text>
+    <rect x="665" y="262" width="170" height="42" rx="21" fill="#000000" stroke="#00ff88" stroke-width="2"/>
+    <text x="750" y="290" text-anchor="middle" fill="#00ff88">VOICE</text>
   </g>
 </svg>
