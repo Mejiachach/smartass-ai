@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Smartass AI - dark Morph Green and black banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.55" stop-color="#021207"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff88"/>
+      <stop offset="0.5" stop-color="#00cc66"/>
+      <stop offset="1" stop-color="#7dffb2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="10" y="10" width="1260" height="340" rx="24" fill="none" stroke="#00cc66" stroke-width="3"/>
+  <rect x="24" y="24" width="1232" height="312" rx="18" fill="none" stroke="#004d26" stroke-width="1.5"/>
+  <g stroke="#00cc66" stroke-opacity="0.35" stroke-width="2" fill="#00ff88">
+    <path d="M60 300 H220 V250 H330" fill="none"/><circle cx="60" cy="300" r="5"/><circle cx="330" cy="250" r="5"/>
+    <path d="M1220 60 H1060 V110 H950" fill="none"/><circle cx="1220" cy="60" r="5"/><circle cx="950" cy="110" r="5"/>
+    <path d="M60 60 H180 V105" fill="none"/><circle cx="60" cy="60" r="5"/>
+    <path d="M1220 300 H1100 V255" fill="none"/><circle cx="1220" cy="300" r="5"/>
+  </g>
+  <text x="640" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" letter-spacing="8" fill="#00cc66">MORPH GREEN / BLACK</text>
+  <text x="640" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900" letter-spacing="4" fill="url(#green)">SMARTASS AI</text>
+  <text x="640" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" fill="#b6ffd1">voice + personality + agents</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="700">
+    <rect x="350" y="262" width="170" height="42" rx="21" fill="#000000" stroke="#00ff88" stroke-width="2"/>
+    <text x="435" y="290" text-anchor="middle" fill="#00ff88">DARK MODE</text>
+    <rect x="540" y="262" width="200" height="42" rx="21" fill="#00cc66"/>
+    <text x="640" y="290" text-anchor="middle" fill="#000000">AGENTS</text>
+    <rect x="760" y="262" width="170" height="42" rx="21" fill="#000000" stroke="#00ff88" stroke-width="2"/>
+    <text x="845" y="290" text-anchor="middle" fill="#00ff88">VOICE</text>
+  </g>
+</svg>
