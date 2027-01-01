@@ -73,6 +73,7 @@
 
 | Date (PST) | Version | Signal |
 | --- | --- | --- |
+| Dec 31, 2026 · 7:27 PM | **v0.10.37** | 🟢 Voice update yourself |
 | Dec 31, 2026 · 7:23 PM | **v0.10.36** | 🟢 Toggle · debug burst/history/settings · quiet gone |
 | Dec 31, 2026 · 7:18 PM | v0.10.35 | Splash dynamic version · START clears hard off · Hey Hey fix |
 | Dec 31, 2026 · 7:12 PM | v0.10.33 | Identity · Gemini-like core loop · wake variants |
