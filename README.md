@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Smartass AI banner" width="100%" />
+<img src="banner.svg?v=2" alt="Smartass AI banner" width="100%" />
 
 # 🟢 SMARTASS AI ⬛
 
