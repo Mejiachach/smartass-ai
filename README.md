@@ -1,32 +1,24 @@
 <div align="center">
 
-```text
-0   1   0   1   1   0   0   1   0   1   1   0   1   0   0   1
-1   0   1   0   0   1   1   0   1   0   0   1   0   1   1   0
-0   0   1   1   0   0   1   0   0   1   1   1   0   0   1   0
-1   1   0   0   1   1   0   1   1   0   0   0   1   1   0   1
-╔═════════════════════════════════════════════════════════╗
-║   ___ __  __   _   ___ _____ _   ___ ___     _   ___    ║
-║  / __|  \/  | /_\ | _ \_   _/_\ / __/ __|   /_\ |_ _|   ║
-║  \__ \ |\/| |/ _ \|   / | |/ _ \\__ \__ \  / _ \ | |    ║
-║  |___/_|  |_/_/ \_\_|_\ |_/_/ \_\___/___/ /_/ \_\___|   ║
-║              S M A R T A S S   A I                      ║
-╚═════════════════════════════════════════════════════════╝
-1   0   0   1   1   0   1   0   0   1   0   0   1   1   1   0
-0   1   1   0   0   1   0   1   1   0   1   1   0   0   0   1
-```
+<img src="banner.svg" alt="Smartass AI — dark Morph Green and black banner" width="100%" />
 
-![Version](https://img.shields.io/badge/VERSION-v0.10.37-00FF41?style=for-the-badge&labelColor=000000)
-![Status](https://img.shields.io/badge/STATUS-89%25_%7C_58%2F65-00FF41?style=for-the-badge&labelColor=000000)
-![Free](https://img.shields.io/badge/FREE-BY_RELIGION-00FF41?style=for-the-badge&labelColor=000000)
+# 🟢 SMARTASS AI ⬛
 
-**🟢 CRT // MATRIX HUD 🟢**
+### `voice + personality + agents`
+
+![version](https://img.shields.io/badge/version-v0.10.37-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![build](https://img.shields.io/badge/build-89%25_(58%2F65)-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![download](https://img.shields.io/badge/download-release-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![access](https://img.shields.io/badge/access-free_by_religion-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![Morph Green](https://img.shields.io/badge/MORPH_GREEN-00CC66?style=for-the-badge&labelColor=000000&color=00CC66)
+![Dark Mode](https://img.shields.io/badge/DARK_MODE-ON-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+![Theme](https://img.shields.io/badge/THEME-GREEN_%2F_BLACK-000000?style=for-the-badge&labelColor=000000&color=00CC66)
+
+> 🟢 **Best viewed in GitHub Dark mode.** GitHub's page theme is a per-user setting (Settings → Appearance) — a repo cannot force dark mode on visitors, so this README is made as dark Morph Green / black as GitHub allows: black banner, green/black badges, and green HUD tables.
+
+**[⬇ Download latest release](https://github.com/Mejiachach/smartass-ai/releases)**
 
 </div>
-
----
-
-## 🟩⬛ STATUS BOARD
 
 ```text
 ╔════════════════════════════════════════════════════════════╗
@@ -47,6 +39,7 @@
 | **Progress** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛ |
 | **Release** | [Download v0.10.37](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.37) |
 | **Access** | **Free by religion** |
+| **Theme** | 🟢 Morph Green `#00CC66` on ⬛ black `#000000` |
 
 ## 🟢 WHAT'S NEW — v0.10.37
 
@@ -92,7 +85,7 @@
 
 ```text
 1 0 1 0 0 1 1 0 1 0 0 1 1 0 1 0 0 1 1 0 1 0 0 1 1 0 1 0
-  > WAKE UP. THE HUD IS GREEN. <
+> WAKE UP. THE HUD IS GREEN. <
 0 1 0 1 1 0 0 1 0 1 1 0 0 1 0 1 1 0 0 1 0 1 1 0 0 1 0 1
 ```
 
