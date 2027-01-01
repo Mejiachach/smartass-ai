@@ -16,8 +16,8 @@
 0   1   1   0   0   1   0   1   1   0   1   1   0   0   0   1
 ```
 
-![Version](https://img.shields.io/badge/VERSION-v0.10.36-00FF41?style=for-the-badge&labelColor=000000)
-![Status](https://img.shields.io/badge/STATUS-89%25_%7C_57%2F64-00FF41?style=for-the-badge&labelColor=000000)
+![Version](https://img.shields.io/badge/VERSION-v0.10.37-00FF41?style=for-the-badge&labelColor=000000)
+![Status](https://img.shields.io/badge/STATUS-89%25_%7C_58%2F65-00FF41?style=for-the-badge&labelColor=000000)
 ![Free](https://img.shields.io/badge/FREE-BY_RELIGION-00FF41?style=for-the-badge&labelColor=000000)
 
 **🟢 CRT // MATRIX HUD 🟢**
@@ -32,8 +32,8 @@
 ╔════════════════════════════════════════════════════════════╗
 ║  SMARTASS AI HUD                        ▓▓ SIGNAL: GREEN  ║
 ╠════════════════════════════════════════════════════════════╣
-║  VERSION ......... v0.10.36  [ LATEST ]                    ║
-║  BUILD STATUS .... 89%  (57/64)                            ║
+║  VERSION ......... v0.10.37  [ LATEST ]                    ║
+║  BUILD STATUS .... 89%  (58/65)                            ║
 ║  PROGRESS ........ ██████████████████░░  89%               ║
 ║  MODE ............ CRT / MATRIX                            ║
 ║  ACCESS .......... FREE BY RELIGION                        ║
@@ -42,17 +42,15 @@
 
 | 🟢 HUD Field | ⬛ Reading |
 | --- | --- |
-| **Version** | `v0.10.36` — Latest |
-| **Status board** | **89% (57/64)** |
+| **Version** | `v0.10.37` — Latest |
+| **Status board** | **89% (58/65)** |
 | **Progress** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛ |
-| **Release** | [Download v0.10.36](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.36) |
+| **Release** | [Download v0.10.37](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.37) |
 | **Access** | **Free by religion** |
 
-## 🟢 WHAT'S NEW — v0.10.36
+## 🟢 WHAT'S NEW — v0.10.37
 
-- 🟩 **Toggle**
-- 🟩 **Debug burst / history / settings**
-- 🟩 **Quiet gone**
+- 🟩 **Voice update yourself**
 
 ## ✅ VERIFICATION
 
@@ -64,6 +62,7 @@
 | Service | 46/46 | 🟢 PASS |
 | Splash | 9/9 | 🟢 PASS |
 | Toggle | 21/21 | 🟢 PASS |
+| VoiceUpdate | 43/43 | 🟢 PASS |
 | Wake | 6/6 + 18/18 + 23/23 | 🟢 PASS |
 
 ## 🕶️ TIMELINE
