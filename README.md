@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Smartass AI — dark Morph Green and black banner" width="100%" />
+<img src="banner.svg" alt="Smartass AI banner" width="100%" />
 
 # 🟢 SMARTASS AI ⬛
 
@@ -10,11 +10,7 @@
 ![build](https://img.shields.io/badge/build-89%25_(59%2F66)-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 ![download](https://img.shields.io/badge/download-release-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 ![access](https://img.shields.io/badge/access-free_by_religion-000000?style=for-the-badge&labelColor=000000&color=00CC66)
-![Morph Green](https://img.shields.io/badge/MORPH_GREEN-00CC66?style=for-the-badge&labelColor=000000&color=00CC66)
-![Dark Mode](https://img.shields.io/badge/DARK_MODE-ON-000000?style=for-the-badge&labelColor=000000&color=00CC66)
-![Theme](https://img.shields.io/badge/THEME-GREEN_%2F_BLACK-000000?style=for-the-badge&labelColor=000000&color=00CC66)
 
-> 🟢 **Best viewed in GitHub Dark mode.** GitHub's page theme is a per-user setting (Settings → Appearance) — a repo cannot force dark mode on visitors, so this README is made as dark Morph Green / black as GitHub allows: black banner, green/black badges, and green HUD tables.
 
 **[⬇ Download latest release](https://github.com/Mejiachach/smartass-ai/releases)**
 
@@ -39,7 +35,7 @@
 | **Progress** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛ |
 | **Release** | [Download v0.10.38](https://github.com/Mejiachach/smartass-ai/releases/tag/v0.10.38) |
 | **Access** | **Free by religion** |
-| **Theme** | 🟢 Morph Green `#00CC66` on ⬛ black `#000000` |
+| **Theme** | 🟢 `#00CC66` on ⬛ `#000000` |
 
 ## 🟢 WHAT'S NEW — v0.10.38
 
